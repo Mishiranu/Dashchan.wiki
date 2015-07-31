@@ -1,0 +1,21 @@
+#### 2.1.0 *07/31/15*
+
+>
+- Showing pages from all imageboards (in settings)
+- Multiple reporting
+- Archiving in HTML
+- HTTP proxy
+- Clearing deleted posts
+
+#### 2.0.0 *07/02/15* - 2.0.5 *07/15/15*
+
+>
+- Modular imageboards support
+- Images rating
+- Warning about file overwriting
+- Imageboards list sorting
+- Opening an original thread from archive
+- Statistics of visited threads, sended replies and created threads
+- Tomorrow style
+- Saving file with original name (in settings)
+- Searching in history and user boards
