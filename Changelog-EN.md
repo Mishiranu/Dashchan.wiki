@@ -1,3 +1,11 @@
+#### 2.2.0 *09/03/15*
+
+>
+- Catalog sorting
+- Local hiding rules
+- "Close all pages" button
+- Displaying all attachments in posts (in settings)
+
 #### 2.1.0 *07/31/15*
 
 >
