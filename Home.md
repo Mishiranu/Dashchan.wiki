@@ -8,13 +8,14 @@ Dashchan - клиент для имиджборд для Android.
 
 Dashchan не поддерживат имиджборд сам по себе. Поддержка той или иной имиджборды осуществляется приложениями-расширениями. Список доступных расширений доступен на [главной странице проекта](/Mishiranu/Dashchan).
 
-[Список изменений](wiki/Changelog-RU).
+* [Список изменений](wiki/Changelog-RU)
+* [Гайд по автоскрытию](http://i.imgur.com/xd1HzmU.png)
 
 ## Связь с автором
 
-Email: [fukurou.mishiranu@gmail.com](mailto:fukurou.mishiranu@gmail.com)  
-Twitter: [@dashdevelop](https://twitter.com/dashdevelop)  
-Reformal: [Dashchan](http://dashchan.reformal.ru)
+* Email: [fukurou.mishiranu@gmail.com](mailto:fukurou.mishiranu@gmail.com)
+* Twitter: [@dashdevelop](https://twitter.com/dashdevelop)
+* Reformal: [Dashchan](http://dashchan.reformal.ru)
 
 Текущее обсуждение доступно в треде на [2ch.hk](https://2ch.hk/mobi/res/590565.html).
 
@@ -22,11 +23,13 @@ Reformal: [Dashchan](http://dashchan.reformal.ru)
 
 ### Для желающих пожертвовать
 
-Номер карты QVC: *4890494002198653*  
-Яндекс.Деньги: *410012427548780*
+* Номер карты QVC: *4890494002198653*
+* Яндекс.Деньги: *410012427548780*
 
 Можно купить QIWI яйцо и скинуть его мне на почту.
 
 ## Что делать при вылете
 
-При вылете приложение сохраняет лог в **Android/data/com.mishiranu.dashchan/errors** внешней памяти. Следует связаться со мной и отправить мне лог, чтобы я смог исправить проблему. Желательно оставить инструкцию по воспроизведению ошибки, если это возможно.
+При вылете приложение сохраняет лог в **Android/data/com.mishiranu.dashchan/errors** внешней памяти.
+
+Следует связаться со мной и отправить мне лог, чтобы я смог исправить проблему. Желательно оставить инструкцию по воспроизведению ошибки, если это возможно.
