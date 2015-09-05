@@ -4,7 +4,7 @@ Dashchan - Android client for imageboards.
 
 The client requires Android 4.0 or higher.
 
-Dashchan doesn't support imageboards by itself. It uses apps-extensions for for this purpose. The list of available extensions is available on [project home page](/Mishiranu/Dashchan).
+Dashchan doesn't support imageboards by itself. It uses apps-extensions for this purpose. The list of available extensions is available on [project home page](/Mishiranu/Dashchan).
 
 [Changelog](wiki/Changelog-EN).
 
