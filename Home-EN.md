@@ -15,8 +15,14 @@ Dashchan doesn't support imageboards by itself. It uses apps-extensions for this
 
 You can use GitHub issues system to contact with me.
 
-## What to do when app crashes
+## Problem solving
 
-The app makes a log in **Android/data/com.mishiranu.dashchan/errors** when crashes.
+Contact me and describe your problem and method of it's reproducing. It's advisable to attach a log, if it possible. The following are possible cases and methods of log obtaining.
 
-You can send this log to me so that I could fix your problem. It's advisable to leave a method of reproducing of your problem, if it possible.
+#### The app crashes
+
+The app makes a log in **Android/data/com.mishiranu.dashchan/errors** when it crashes.
+
+#### The app shows "Extension error" or "Unable to download data" messages
+
+You must create **logs** directory in **Android/data/com.mishiranu.dashchan**. The logs will be saved in this directory when some failures appears. You must restart app after making a directory.
