@@ -1,4 +1,4 @@
-#### 2.2.0 *09/03/15*
+#### 2.2.0 *09/03/15* - 2.2.2 *09/20/15*
 
 >
 - Catalog sorting
@@ -6,7 +6,7 @@
 - "Close all pages" button
 - Displaying all attachments in posts (in settings)
 
-#### 2.1.0 *07/31/15*
+#### 2.1.0 *07/31/15* - 2.1.3 *08/02/15*
 
 >
 - Showing pages from all imageboards (in settings)
