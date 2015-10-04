@@ -1,3 +1,9 @@
+#### 2.3.0 *10/04/15*
+
+>
+- Displaying threads as grid
+- Threads page filter
+
 #### 2.2.0 *09/03/15* - 2.2.2 *09/20/15*
 
 >
