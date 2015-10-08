@@ -40,7 +40,7 @@ You must create **logs** directory in **Android/data/com.mishiranu.dashchan**. T
 
 * `page_number` — go to page by its number (for example, `4`)
 
-#### В треде
+#### In thread
 
 * `post_index` — go to post by its ordinal index (for example, `12`)
 * `post_number` — go to post by its real number (for example, `307707`)
