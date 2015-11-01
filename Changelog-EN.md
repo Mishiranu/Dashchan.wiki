@@ -1,3 +1,6 @@
+🔧 — Configurable  
+💡 — Extensions feature
+
 #### 2.3.0 *10/04/15*
 
 >
@@ -10,13 +13,13 @@
 - Catalog sorting
 - Local hiding rules
 - "Close all pages" button
-- Displaying all attachments in posts (in settings)
+- 🔧 Displaying all attachments in posts
 
 #### 2.1.0 *07/31/15* - 2.1.3 *08/02/15*
 
 >
-- Showing pages from all imageboards (in settings)
-- Multiple reporting
+- 🔧 Displaying pages from all imageboards
+- 💡 Multiple reporting
 - Archiving in HTML
 - HTTP proxy
 - Clearing deleted posts
@@ -25,11 +28,29 @@
 
 >
 - Modular imageboards support
-- Images rating
+- 💡 Images rating
 - Warning about file overwriting
 - Imageboards list sorting
-- Opening an original thread from archive
+- 💡 Opening an original thread from archive
 - Statistics of visited threads, sended replies and created threads
 - Tomorrow style
-- Saving file with original name (in settings)
+- 🔧 Saving file with original name
 - Searching in history and user boards
+
+#### 1.12.0 *05/10/15* - 1.12.6 *06/22/15*
+
+>
+- Multiple attaching at once (4.4 required)
+- Poster's email copying
+- Hiding spoilers
+
+#### 1.11.0 *04/19/15* - 1.11.3 *05/01/15*
+
+>
+- Viewing poster's email
+- Removing specific entries from history
+- Removing file name on posting
+- 💡 Marking images as spoiled
+- 💡 Removing own posts
+- Backing up settings and data
+- Posts hiding
