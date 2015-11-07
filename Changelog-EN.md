@@ -1,7 +1,7 @@
 🔧 — Configurable  
 💡 — Extensions feature
 
-#### 2.3.0 *10/04/15*
+#### 2.3.0 *10/04/15* - 2.3.2 *10/23/15*
 
 >
 - Displaying threads as grid
