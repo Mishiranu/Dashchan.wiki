@@ -1,6 +1,18 @@
 🔧 — Configurable  
 💡 — Extensions feature
 
+#### 2.4.0 *11/12/15*
+
+>
+- 💡 List of archived threads on board
+- 🔧 Closing pages by "back" button
+- Search results grouping
+- 💡 Number of unique posters in threads
+- Marking own posts and replies to them
+- 🔧 Loading a catalog of threads by default
+- 🔧 Subdirectory pattern in downloading dialog
+- Hiding replies tree
+
 #### 2.3.0 *10/04/15* - 2.3.2 *10/23/15*
 
 >
