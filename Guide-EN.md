@@ -34,6 +34,6 @@ Ordinary characters are used to specify a path excepting forbidden system's ones
 
 In case of empty thread title it replaced by OP comment. Empty values will be replaced to `null`.
 
-You can put special characters and text arround in `<>` characters to avoid null values (no more than one special character). When special character is empty, a part of path inside `<>` will be removed.
+You can put special characters and text around in `<>` characters to avoid null values (no more than one special character). When special character is empty, a part of path inside `<>` will be removed.
 
 The default pattern is `\c-<\b->\t`. It will be replaced to `channame-boardname-threadnumber` if board code isn't empty, otherwise it will be replaced to `channame-threadnumber`.
