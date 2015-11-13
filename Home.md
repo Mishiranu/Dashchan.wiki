@@ -8,8 +8,8 @@ Dashchan — клиент для имиджборд для Android.
 
 Dashchan не поддерживат имиджборд сам по себе. Поддержка той или иной имиджборды осуществляется приложениями-расширениями. Список доступных расширений доступен на [главной странице проекта](/Mishiranu/Dashchan).
 
-* [Список изменений](wiki/Changelog-RU)
-* [Руководство](wiki/Guide-RU)
+* [Список изменений](/Mishiranu/Dashchan/wiki/Changelog-RU)
+* [Руководство](/Mishiranu/Dashchan/wiki/Guide-RU)
 * [Гайд по автоскрытию](http://i.imgur.com/xd1HzmU.png)
 
 ## Связь с автором
