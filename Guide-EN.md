@@ -26,11 +26,11 @@ This option is used for automatic generation of subdirectory path in case of sav
 
 Ordinary characters are used to specify a path excepting forbidden system's ones (they will be replaced with `_`). The following special characters are used for substituting the corresponding values:
 
-`\c` — Imageboard code (`dvach`, `fourchan`, ...)  
-`\d` — Imageboard title (`2ch.hk`, `4chan.org`, ...)  
-`\b` — Board code (`b`, `g`, ...)  
-`\t` — Thread identifier (`625219`, ...)  
-`\e` — Thread title (`Dashchan thread`, ...)
+* `\c` — Imageboard code (`dvach`, `fourchan`, ...)
+* `\d` — Imageboard title (`2ch.hk`, `4chan.org`, ...)
+* `\b` — Board code (`b`, `g`, ...)
+* `\t` — Thread identifier (`625219`, ...)
+* `\e` — Thread title (`Dashchan thread`, ...)
 
 In case of empty thread title it replaced by OP comment. Empty values will be replaced to `null`.
 
