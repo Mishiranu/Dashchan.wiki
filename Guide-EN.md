@@ -28,12 +28,12 @@ Ordinary characters are used to specify a path excepting forbidden system's ones
 
 * `\c` — Imageboard code (`dvach`, `fourchan`, ...)
 * `\d` — Imageboard title (`2ch.hk`, `4chan.org`, ...)
-* `\b` — Board code (`b`, `g`, ...)
+* `\b` — *Board code* (`b`, `g`, ...)
 * `\t` — Thread identifier (`625219`, ...)
-* `\e` — Thread title (`Dashchan thread`, ...)
+* `\e` — *Thread title* (`Dashchan thread`, ...)
 
-In case of empty thread title it replaced by OP comment. Empty values will be replaced to `null`.
+Italicized special characters may take `null` value. You can put them and text around in `<>` characters to avoid empty values (no more than one special character). When special character is empty, a part of path inside `<>` will be removed.
 
-You can put special characters and text around in `<>` characters to avoid null values (no more than one special character). When special character is empty, a part of path inside `<>` will be removed.
-
-The default pattern is `\c-<\b->\t`. It will be replaced to `channame-boardname-threadnumber` if board code isn't empty, otherwise it will be replaced to `channame-threadnumber`.
+The default pattern is `\c-<\b->\t`.  
+On `2ch.hk` on `mobi` in thread `625219` pattern will be replaced with `dvach-mobi-625219`.  
+On `arhivach.org` in thread `117403` pattern will be replaced with `arhivach-117403`. A board code always takes `null` value, so `null-` part is removed according to pattern.
