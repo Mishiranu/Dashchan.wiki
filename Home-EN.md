@@ -18,7 +18,7 @@ You can use GitHub issues system to contact with me.
 
 ## Playing WebM
 
-You need to install [https://github.com/Mishiranu/Dashchan/raw/master/update/package/DashchanWebm.apk](codecs) to make player works. Then you can enable player usage in application settings.  После этого в настройках можно включить использование встроенного WebM плеера. It was decided to move codecs in separate extension because their size 3 times greater client's one. You can update codecs like other extensions in application settings.
+You need to install [codecs](https://github.com/Mishiranu/Dashchan/raw/master/update/package/DashchanWebm.apk) to make player works. Then you can enable player usage in application settings.  После этого в настройках можно включить использование встроенного WebM плеера. It was decided to move codecs in separate extension because their size 3 times greater client's one. You can update codecs like other extensions in application settings.
 
 ## Problem solving
 
