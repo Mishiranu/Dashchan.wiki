@@ -16,6 +16,10 @@ Dashchan doesn't support imageboards by itself. It uses apps-extensions for this
 
 You can use GitHub issues system to contact with me.
 
+## Playing WebM
+
+You need to install [https://github.com/Mishiranu/Dashchan/raw/master/update/package/DashchanWebm.apk](codecs) to make player works. Then you can enable player usage in application settings.  После этого в настройках можно включить использование встроенного WebM плеера. It was decided to move codecs in separate extension because their size 3 times greater client's one. You can update codecs like other extensions in application settings.
+
 ## Problem solving
 
 Contact me and describe your problem and method of it's reproducing. It's advisable to attach a log, if it possible. The following are possible cases and methods of log obtaining.
