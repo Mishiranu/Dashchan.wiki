@@ -1,7 +1,19 @@
 🔧 — Configurable  
-💡 — Extensions feature
+💡 — Extension feature
 
-#### 2.5.0 *01/25/16*
+#### 2.6.0 *04/18/16*
+
+>
+- Strikethrough links to hidden posts
+- 🔧 Seeking video to any frame
+- Normie style
+- 🔧 Cache size
+- Autohide testing
+- Adding/deleting user post mark
+- Playing video in gallery
+- Changelog viewing
+
+#### 2.5.0 *01/25/16* — 2.5.7 *04/01/16*
 
 >
 - Swipe gesture for closing images
