@@ -4,7 +4,7 @@
 #### 2.7.0 *05/27/16*
 
 >
-- Favorites thread sorting (long tap)
+- Favorites thread sorting (two-fingered long tap)
 - Minimizing post sending
 - Reply from thread preview
 - 🔧 Loading nearest image in gallery
