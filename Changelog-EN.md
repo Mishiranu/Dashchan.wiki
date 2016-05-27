@@ -1,6 +1,14 @@
 🔧 — Configurable  
 💡 — Extension feature
 
+#### 2.7.0 *05/27/16*
+
+>
+- Favorites thread sorting (long tap)
+- Minimizing post sending
+- Reply from thread preview
+- 🔧 Loading nearest image in gallery
+
 #### 2.6.0 *04/18/16*
 
 >
