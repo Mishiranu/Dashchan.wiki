@@ -1,6 +1,6 @@
 ## About
 
-Dashchan - Android client for imageboards.
+Dashchan — Android client for imageboards.
 
 The client requires Android 4.0 or higher.
 
