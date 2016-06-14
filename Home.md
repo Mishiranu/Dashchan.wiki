@@ -19,7 +19,7 @@ Dashchan не поддерживат имиджборд сам по себе. П
 * Twitter: [@dashdevelop](https://twitter.com/dashdevelop)
 * Reformal: [Dashchan](http://dashchan.reformal.ru)
 
-Текущее обсуждение — в треде на [2ch.hk](https://2ch.hk/mobi/res/608310.html).
+Текущее обсуждение — в треде на [2ch.hk](https://2ch.hk/mobi/res/827141.html).
 
 Также для связи можно использовать систему проблем (Issues) на GitHub.
 
