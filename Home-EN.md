@@ -2,7 +2,7 @@
 
 Dashchan — Android client for imageboards.
 
-The client requires Android 4.0 or higher.
+The client requires Android 4.1 or higher.
 
 Dashchan doesn't support imageboards by itself. It uses apps-extensions for this purpose. The list of available extensions is available on [project home page](/Mishiranu/Dashchan).
 
@@ -19,7 +19,7 @@ You can use GitHub issues system to contact with me.
 
 ## Playing WebM
 
-You need to install [codecs](https://github.com/Mishiranu/Dashchan/raw/master/update/package/DashchanWebm.apk) to make player works. Then you can enable player usage in application settings. It was decided to move codecs in separate extension because their size is 3 times greater client's one. You can update codecs like other extensions in application settings.
+You need to install [codecs](https://github.com/Mishiranu/Dashchan/raw/master/update/package/DashchanWebm.apk) to make player works. Then you can enable player usage in application settings. It was decided to move codecs in separate extension because their size is 4 times greater client's one. You can update codecs like other extensions in application settings.
 
 ## Problem solving
 
