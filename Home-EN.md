@@ -8,7 +8,7 @@ Dashchan doesn't support imageboards by itself. It uses apps-extensions for this
 
 * [Changelog](/Mishiranu/Dashchan/wiki/Changelog-EN)
 * [Guide](/Mishiranu/Dashchan/wiki/Guide-EN)
-* [How to make an extension](/Mishiranu/DashchanLibrary/wiki/Extension-devepment-tutorial)
+* [How to make an extension](/Mishiranu/DashchanExtensions/wiki/Extension-devepment-tutorial)
 
 ## Contact author
 
