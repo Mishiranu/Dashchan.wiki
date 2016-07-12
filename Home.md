@@ -11,7 +11,7 @@ Dashchan не поддерживат имиджборд сам по себе. П
 * [Список изменений](/Mishiranu/Dashchan/wiki/Changelog-RU)
 * [Руководство](/Mishiranu/Dashchan/wiki/Guide-RU)
 * [Гайд по автоскрытию](http://i.imgur.com/xd1HzmU.png)
-* [Создание расширения](/Mishiranu/DashchanExtensions/wiki/Extension-devepment-tutorial)
+* [Создание расширения](/Mishiranu/Dashchan-Extensions/wiki/Extension-devepment-tutorial)
 
 ## Связь с автором
 
