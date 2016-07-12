@@ -1,7 +1,15 @@
 🔧 — Configurable  
 💡 — Extension feature
 
-#### 2.7.0 *05/27/16*
+#### 2.8.0 *07/12/16*
+
+>
+- JPEG orientation accounting in gallery
+- Image re-encoding option in posting window
+- View metadata from JPEG images
+- 🔧 Highlight unread posts modes
+
+#### 2.7.0 *05/27/16* — 2.7.3 *06/26/16*
 
 >
 - Favorites thread sorting (two-fingered long tap)
