@@ -1,7 +1,17 @@
 🔧 — Configurable  
 💡 — Extension feature
 
-#### 2.8.0 *07/12/16*
+#### 2.9.0 *10/26/16*
+
+>
+- Display search results in separate window
+- "Share" via browser button
+- 🔧 Disabling watcher for deleted threads
+- 🔧 Navigation drawer initial position
+- Advanced preferences (see wiki)
+- Bumplimit icon
+
+#### 2.8.0 *07/12/16* — 2.8.3 *08/26/16*
 
 >
 - JPEG orientation accounting in gallery
