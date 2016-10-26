@@ -45,8 +45,8 @@
 ```JSON
 {
     "userAgent": {
-        "dvach": "Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:23.0) Gecko/20131011 Firefox/23.0",
-        "client": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:49.0) Gecko/20100101 Firefox/49.0"
+        "dvach": "Mozilla/5.0 (rv:23.0) Gecko/20131011 Firefox/23.0",
+        "client": "Mozilla/5.0 (rv:49.0) Gecko/20100101 Firefox/49.0"
     },
     "singleConnection": ["cirno"],
     "googleCookie": {
