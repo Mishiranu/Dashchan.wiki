@@ -1,6 +1,15 @@
 🔧 — Configurable  
 💡 — Extension feature
 
+#### 2.10.0 *04/23/17*
+
+>
+- Sharing files and links via Dashchan
+- 🔧 Advanced search
+- Clearing deleted favorite threads
+- Cookie blocking
+- 🔧 Disabling history
+
 #### 2.9.0 *10/26/16*
 
 >
