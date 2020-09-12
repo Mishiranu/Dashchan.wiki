@@ -1,125 +1,125 @@
 🔧 — Configurable  
 💡 — Extension feature
 
-#### 2.10.0 *04/23/17*
+#### 2.10.0 *04/23/17* — 2.10.4 *11/03/18*
 
 >
-- Sharing files and links via Dashchan
+- Allow to share files and links via Dashchan
 - 🔧 Advanced search
-- Clearing deleted favorite threads
-- Cookie blocking
-- 🔧 Disabling history
+- Allow to clear deleted favorite threads
+- Allow to block cookies
+- 🔧 Allow to disable history
 
 #### 2.9.0 *10/26/16*
 
 >
-- Display search results in separate window
-- "Share" via browser button
-- 🔧 Disabling watcher for deleted threads
-- 🔧 Navigation drawer initial position
+- Allow to display search results in a separate window
+- Allow to "share" via web-browser
+- 🔧 Automatically disable favorites watcher for deleted threads
+- 🔧 Initial position of navigation drawer
 - Advanced preferences (see wiki)
-- Bumplimit icon
+- Bump limit icon
 
 #### 2.8.0 *07/12/16* — 2.8.3 *08/26/16*
 
 >
-- JPEG orientation accounting in gallery
-- Image re-encoding option in posting window
-- View metadata from JPEG images
-- 🔧 Highlight unread posts modes
+- Account JPEG orientation in gallery
+- Allow to re-encode images
+- Allow to view metadata from JPEG images
+- 🔧 Unread posts highlighting modes
 
 #### 2.7.0 *05/27/16* — 2.7.3 *06/26/16*
 
 >
-- Favorites thread sorting (two-fingered long tap)
-- Minimizing post sending
-- Reply from thread preview
-- 🔧 Loading nearest image in gallery
+- Allow to reorder favorite threads (two-fingered long tap)
+- Allow to minimize posting window
+- Allow to reply from thread preview
+- 🔧 Load nearest image in gallery
 
 #### 2.6.0 *04/18/16*
 
 >
 - Strikethrough links to hidden posts
-- 🔧 Seeking video to any frame
-- Normie style
-- 🔧 Cache size
-- Autohide testing
-- Adding/deleting user post mark
-- Playing video in gallery
-- Changelog viewing
+- 🔧 Allow to seek video to any frame
+- "Normie" theme
+- 🔧 Allow to adjust cache size
+- Allow to test autohide rules
+- Allow to add/delete user post mark
+- Move video playback to gallery
+- Allow to view changelog
 
 #### 2.5.0 *01/25/16* — 2.5.7 *04/01/16*
 
 >
-- Swipe gesture for closing images
-- 💡 Number of remaining characters in post
-- 🔧 Inlined WebM player
-- 💡 Diplaying ban reason and list of rejected words
-- 🔧 Checking for updates on startup
+- Allow to close gallery using swipe gesture
+- 💡 Display number of remaining characters in post comment
+- 🔧 Built-in WebM player
+- 💡 Display ban reason and list of rejected words
+- 🔧 Check for updates on startup
 - 🔧 SFW mode
 
 #### 2.4.0 *11/12/15* — 2.4.4 *12/31/15*
 
 >
-- 💡 List of archived threads on board
-- 🔧 Closing pages by "back" button
-- Search results grouping
-- 💡 Number of unique posters in threads
-- Marking own posts and replies to them
-- 🔧 Loading a catalog of threads by default
-- 🔧 Subdirectory pattern in downloading dialog
-- Hiding replies tree
+- 💡 Display archived threads on a board
+- 🔧 Allow to close pages by "back" button
+- Allow to group search results
+- 💡 Display number of unique posters in threads
+- Allow to mark own posts and highlight replies to them
+- 🔧 Load a catalog of threads by default
+- 🔧 Subdirectory pattern in download configuration dialog
+- Allow to hide replies tree
 
 #### 2.3.0 *10/04/15* — 2.3.2 *10/23/15*
 
 >
-- 🔧 Displaying threads as grid
-- Threads page filter
+- 🔧 Display threads as grid
+- Allow to filter threads list
 
 #### 2.2.0 *09/03/15* — 2.2.2 *09/20/15*
 
 >
-- Catalog sorting
-- Local hiding rules
-- "Close all pages" button
-- 🔧 Displaying all attachments in posts
+- Allow to order threads list in catalog
+- Thread-specific hide rules
+- Allow to close all page at once
+- 🔧 Display all attachments in posts
 
 #### 2.1.0 *07/31/15* — 2.1.3 *08/02/15*
 
 >
-- 🔧 Displaying pages from all imageboards
-- 💡 Multiple reporting
-- Archiving in HTML
-- HTTP proxy
-- Clearing deleted posts
+- 🔧 Display pages from all forums
+- 💡 Allow to report multiple posts
+- Allow to archive into HTML file
+- 🔧 HTTP proxy
+- Allow to clear deleted posts
 
 #### 2.0.0 *07/02/15* — 2.0.5 *07/15/15*
 
 >
-- Modular imageboards support
-- 💡 Images rating
-- Warning about file overwriting
-- Imageboards list sorting
-- 💡 Opening an original thread from archive
-- Statistics of visited threads, sended replies and created threads
-- Tomorrow style
-- 🔧 Saving file with original name
-- Searching in history and user boards
+- Support for multiple forums via extensions
+- 💡 Allow to change image rating
+- Warn about file overwriting
+- Allow to reorder forums list
+- 💡 Allow to open an original thread from archive
+- Statistics of visited threads, sent replies, and created threads
+- "Tomorrow" theme
+- 🔧 Save file with original name
+- Search in history and user boards
 
 #### 1.12.0 *05/10/15* — 1.12.6 *06/22/15*
 
 >
-- Multiple attaching at once (4.4 required)
-- Poster's email copying
-- Hiding spoilers
+- Allow to attaching multiple files at once (4.4+ is required)
+- Allow to copy poster's email
+- Allow to hide text in spoilers
 
 #### 1.11.0 *04/19/15* — 1.11.3 *05/01/15*
 
 >
-- Viewing poster's email
-- Removing specific entries from history
-- Removing file name on posting
-- 💡 Marking images as spoiled
-- 💡 Removing own posts
-- Backing up settings and data
-- Posts hiding
+- Allow to view poster's email
+- Allow to remove entries from history
+- Allow to remove file name on posting
+- 💡 Allow to mark images as spoilers
+- 💡 Allow to delete own posts
+- Allow to backup settings and data
+- Allow to hide posts
