@@ -27,8 +27,8 @@ Contact me and describe your problem and method of its reproducing. It's highly 
 
 #### The application crashes
 
-The applications writes crash logs to `Android/data/com.mishiranu.dashchan/errors` when it crashes.
+The application writes crash logs to `Android/data/com.mishiranu.dashchan/errors` when it crashes.
 
 #### The application shows "Extension error" or "Unable to download data" messages
 
-You should create `logs` directory in `Android/data/com.mishiranu.dashchan`. Logs will be saved to this directory when such incidents happen. You must restart the application after creating the directory.
+You should create `logs` directory in `Android/data/com.mishiranu.dashchan`. Logs will be saved to this directory when such incidents happen. You should also restart the application after creating the directory.
