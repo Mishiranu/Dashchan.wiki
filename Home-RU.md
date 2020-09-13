@@ -1,5 +1,3 @@
-[Read in English](wiki/Home-EN).
-
 ## О программе
 
 Dashchan — клиент для имиджборд для Android.
