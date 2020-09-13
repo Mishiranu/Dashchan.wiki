@@ -4,7 +4,7 @@ Dashchan — Android client for imageboards.
 
 The client requires Android 4.1 or higher.
 
-Dashchan doesn't support imageboards by itself. It uses apps-extensions for this purpose. The list of available extensions is available on [project home page](/Mishiranu/Dashchan).
+Dashchan doesn't support imageboards by itself. It uses extension applications for this purpose. The list of extensions is available at [the project home page](/Mishiranu/Dashchan).
 
 * [Changelog](/Mishiranu/Dashchan/wiki/Changelog-EN)
 * [Guide](/Mishiranu/Dashchan/wiki/Guide-EN)
@@ -15,20 +15,20 @@ Dashchan doesn't support imageboards by itself. It uses apps-extensions for this
 * Email: [fukurou.mishiranu@gmail.com](mailto:fukurou.mishiranu@gmail.com)
 * Twitter: [@dashdevelop](https://twitter.com/dashdevelop)
 
-You can use GitHub issues system to contact with me.
+You can also use GitHub issues system to contact me.
 
 ## Playing WebM
 
-You need to install [codecs](https://github.com/Mishiranu/Dashchan-Extensions/raw/master/update/package/DashchanWebm.apk) to make player works. Then you can enable player usage in application settings. It was decided to move codecs in separate extension because their size is 4 times greater client's one. You can update codecs like other extensions in application settings.
+You need to install [codecs](https://github.com/Mishiranu/Dashchan-Extensions/raw/master/update/package/DashchanWebm.apk). Then you can enable player in application settings. It was decided to move codecs to a separate extension because the size of the libraries is 4 times greater than the client's one. You can update the codecs like other extensions in the application settings.
 
 ## Problem solving
 
-Contact me and describe your problem and method of it's reproducing. It's advisable to attach a log, if it possible. The following are possible cases and methods of log obtaining.
+Contact me and describe your problem and method of its reproducing. It's highly recommended to attach a log, if it's possible. See for the details of possible cases and methods of getting logs below.
 
-#### The app crashes
+#### The application crashes
 
-The app makes a log in **Android/data/com.mishiranu.dashchan/errors** when it crashes.
+The applications writes crash logs to `Android/data/com.mishiranu.dashchan/errors` when it crashes.
 
-#### The app shows "Extension error" or "Unable to download data" messages
+#### The application shows "Extension error" or "Unable to download data" messages
 
-You must create **logs** directory in **Android/data/com.mishiranu.dashchan**. The logs will be saved in this directory when some failures appears. You must restart app after making a directory.
+You should create `logs` directory in `Android/data/com.mishiranu.dashchan`. Logs will be saved to this directory when such incidents happen. You must restart the application after creating the directory.
