@@ -1,6 +1,23 @@
 🔧 — Configurable  
 💡 — Extension feature
 
+#### 3.0.0 *09/17/20*
+
+>
+- Theme engine
+- Use Storage Access Framework to download files
+- Display more information about JPEG images from Exif
+- 🔧 Add thread to favorites only replying without sage
+- Allow to install any known extension from "Updates" screen
+- Display statistics in a table
+- Compatibility preferences
+- New application icon
+- hCaptcha support
+- Invisible reCAPTCHA 2 support
+- StormWall support
+- WebView proxy support
+- Drop SoundCloud and YouTube support
+
 #### 2.10.0 *04/23/17* — 2.10.4 *11/03/18*
 
 >
