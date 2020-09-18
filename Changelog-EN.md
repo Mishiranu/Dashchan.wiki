@@ -1,7 +1,7 @@
 🔧 — Configurable  
 💡 — Extension feature
 
-#### 3.0.0 *09/17/20*
+#### 3.0.0 *09/17/20* — 3.0.1 *09/18/20*
 
 >
 - Theme engine
