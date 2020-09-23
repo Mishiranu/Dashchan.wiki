@@ -21,7 +21,7 @@ Dashchan не поддерживает имиджборды сам по себе
 
 #### Для желающих пожертвовать
 
-* Bitcoin: `15UhL6NghsbhsgkDszNDbtnutcGn771Bbe`
+* Bitcoin: `BC1QUUGGNY8WR2PA3526XCSTLUE9V2QZQP6PY4RLKH`
 
 ## Воспроизведение WebM
 
