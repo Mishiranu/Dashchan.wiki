@@ -140,3 +140,23 @@
 - 💡 Allow to delete own posts
 - Allow to backup settings and data
 - Allow to hide posts
+
+#### 1.10.0 *04/04/15* — 1.10.4 *04/09/15*
+
+>
+- Allow to make a threadshot
+- 💡 Display bump limit divider in posts list
+- 🔧 Scroll thread when scrolling gallery
+
+
+#### 1.9.0 *03/01/15* — 1.9.3 *03/09/15*
+
+>
+- 💡 Allow to report posts
+- Display last posts in threads list (in original post dialog)
+- 🔧 Automatically enable watcher when thread is added to favorites
+- 🔧 Automatically add thread to favorites on reply
+- "Burichan" theme
+- 🔧 Allow to choose subdirectory to download files
+- 💡 Load posts from other threads on link click
+- Allow to copy post's comment markup
