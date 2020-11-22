@@ -1,6 +1,23 @@
 🔧 — Configurable  
 💡 — Extension feature
 
+#### 3.1.0 *09/17/20*
+
+>
+- Save scroll position in threads
+- Partial video playback
+- Brotli HTTP compression support
+- Allow to autohide by file name
+- 🔧 Display threads list as list or small grid
+- AV1 video support
+- Allow to erase threads from cache
+- 🔧 Clear old posts in cyclical threads automatically
+- Captcha solving services support
+- Gestures on replies tree screen
+- Refresh favorite threads in foreground
+- 🔧 Reply notifications in favorite threads
+- 🔧 Delete cookies on exit
+
 #### 3.0.0 *09/17/20* — 3.0.4 *09/30/20*
 
 >
