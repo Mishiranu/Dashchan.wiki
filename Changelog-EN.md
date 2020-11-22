@@ -1,7 +1,7 @@
 🔧 — Configurable  
 💡 — Extension feature
 
-#### 3.1.0 *09/17/20*
+#### 3.1.0 *11/22/20*
 
 >
 - Save scroll position in threads
